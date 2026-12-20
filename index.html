@@ -42,7 +42,7 @@ const D=JSON.parse(document.getElementById('data').textContent);
 const $=id=>document.getElementById(id);
 let cur=-1,L='ar';
 try{L=localStorage.getItem('lang')==='en'?'en':'ar'}catch(e){}
-const T={ar:{all:'الكل',foot:'كل الأسعار بالجنيه المصري. بلّغ الكابتن بطلبك.',btn:'English'},en:{all:'All',foot:'All prices are in EGP. Tell your captain your order.',btn:'عربي'}};
+const T={ar:{all:'الكل',foot:'كل الأسعار بالجنيه المصري. بلّغ الكابتن بطلبك. (يتم اضافة 14% قيمة مضافة)',btn:'English'},en:{all:'All',foot:'All prices are in EGP. Tell your captain your order. (A 14% VAT will be added.)',btn:'عربي'}};
 $('lang').onclick=()=>{L=L==='ar'?'en':'ar';try{localStorage.setItem('lang',L)}catch(e){}render()};
 function el(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
 const ICONS={instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',facebook:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg>',tiktok:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 3h3a5 5 0 0 0 4 4v3a8 8 0 0 1-4-1.2V15a6 6 0 1 1-6-6v3.2a2.8 2.8 0 1 0 3 2.8V3z"/></svg>'};
